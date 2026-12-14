@@ -1,0 +1,19 @@
+# Passwords of the build: never commit
+secrets.h
+
+# Visual Micro / Visual Studio
+__vm/
+obj/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+.vs/
+
+# Build output and local tools
+*.bin
+*.exe
+version.h
+version.sha
+version.txt
+password.txt
+upgrade.*
