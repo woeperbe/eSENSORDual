@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 720" width="980" height="720" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>.t{font-size:15px;fill:#1d1d1f}.s{font-size:12.5px;fill:#555}.b{font-weight:700}.pin{font-size:13px;fill:#1d1d1f;font-weight:600}</style>
+<text x="40" y="44" class="t b" font-size="22">eSensorDual32 – schematic</text>
+<text x="40" y="68" class="s">ESP32 with two DS18B20 temperature sensors on one 1-Wire bus (GPIO5)</text>
+<rect x="40" y="100" width="250" height="340" rx="10" fill="#f3f5f7" stroke="#1d1d1f" stroke-width="2.2"/>
+<text x="165" y="215" text-anchor="middle" class="t b">ESP32 DevKit</text>
+<text x="165" y="236" text-anchor="middle" class="s">ESP32-WROOM-32, 4 MB flash</text>
+<text x="165" y="300" text-anchor="middle" class="s">Power: USB 5 V</text>
+<text x="165" y="318" text-anchor="middle" class="s">(on-board 3.3 V regulator)</text>
+<rect x="22" y="290" width="20" height="40" rx="3" fill="#d9dde2" stroke="#1d1d1f" stroke-width="2"/>
+<text x="14" y="310" text-anchor="middle" class="s" transform="rotate(-90 14 310)">USB</text>
+<text x="278" y="155" text-anchor="end" class="pin">3V3</text>
+<circle cx="290" cy="150" r="4" fill="#1d1d1f"/>
+<text x="278" y="275" text-anchor="end" class="pin">GPIO5</text>
+<circle cx="290" cy="270" r="4" fill="#1d1d1f"/>
+<text x="278" y="395" text-anchor="end" class="pin">GND</text>
+<circle cx="290" cy="390" r="4" fill="#1d1d1f"/>
+<path d="M290 150H770" stroke="#d62f1f" stroke-width="2.6" fill="none" />
+<path d="M290 270H810" stroke="#c98f00" stroke-width="2.6" fill="none" />
+<path d="M290 390H850" stroke="#1d1d1f" stroke-width="2.6" fill="none" />
+<text x="300" y="140" class="s" fill="#d62f1f">+3.3 V</text>
+<text x="300" y="260" class="s">DQ (1-Wire data)</text>
+<text x="300" y="380" class="s">GND</text>
+<circle cx="410" cy="150" r="5" fill="#d62f1f"/>
+<circle cx="410" cy="270" r="5" fill="#c98f00"/>
+<path d="M410 150V178l10 6-20 12 20 12-20 12 20 12-20 12 10 6V270" stroke="#1d1d1f" stroke-width="2.2" fill="none" />
+<text x="428" y="208" class="t b">R1</text><text x="428" y="227" class="t">4.7 kΩ</text><text x="428" y="244" class="s">pull-up</text>
+<circle cx="500" cy="150" r="5" fill="#d62f1f"/>
+<circle cx="500" cy="390" r="5" fill="#1d1d1f"/>
+<path d="M500 150V316M486 316H514M486 326H514M500 326V390" stroke="#777777" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+<path d="M500 279V261" stroke="#fff" stroke-width="7"/>
+<path d="M500 279A9 9 0 0 1 500 261" stroke="#777777" stroke-width="2.6" fill="none" />
+<text x="478" y="318" text-anchor="end" class="s">C1 100 nF</text><text x="478" y="336" text-anchor="end" class="s">(optional)</text>
+<rect x="530" y="450" width="140" height="70" rx="8" fill="#eef4fb" stroke="#1d1d1f" stroke-width="2.2"/>
+<text x="600" y="482" text-anchor="middle" class="t b">DS18B20</text>
+<text x="600" y="502" text-anchor="middle" class="s">U1</text>
+<text x="600" y="545" text-anchor="middle" class="t b">Sensor 0</text>
+<path d="M560 450V150" stroke="#d62f1f" stroke-width="2.6" fill="none" />
+<circle cx="560" cy="150" r="5" fill="#d62f1f"/>
+<text x="560" y="464" text-anchor="middle" class="s" font-size="10.5">VDD</text>
+<path d="M600 450V270" stroke="#c98f00" stroke-width="2.6" fill="none" />
+<circle cx="600" cy="270" r="5" fill="#c98f00"/>
+<text x="600" y="464" text-anchor="middle" class="s" font-size="10.5">DQ</text>
+<path d="M640 450V390" stroke="#1d1d1f" stroke-width="2.6" fill="none" />
+<circle cx="640" cy="390" r="5" fill="#1d1d1f"/>
+<text x="640" y="464" text-anchor="middle" class="s" font-size="10.5">GND</text>
+<path d="M560 279V261" stroke="#fff" stroke-width="7"/>
+<path d="M560 279A9 9 0 0 1 560 261" stroke="#d62f1f" stroke-width="2.6" fill="none" />
+<path d="M560 399V381" stroke="#fff" stroke-width="7"/>
+<path d="M560 399A9 9 0 0 1 560 381" stroke="#d62f1f" stroke-width="2.6" fill="none" />
+<path d="M600 399V381" stroke="#fff" stroke-width="7"/>
+<path d="M600 399A9 9 0 0 1 600 381" stroke="#c98f00" stroke-width="2.6" fill="none" />
+<rect x="740" y="450" width="140" height="70" rx="8" fill="#eef4fb" stroke="#1d1d1f" stroke-width="2.2"/>
+<text x="810" y="482" text-anchor="middle" class="t b">DS18B20</text>
+<text x="810" y="502" text-anchor="middle" class="s">U2</text>
+<text x="810" y="545" text-anchor="middle" class="t b">Sensor 1</text>
+<path d="M770 450V150" stroke="#d62f1f" stroke-width="2.6" fill="none" />
+<circle cx="770" cy="150" r="5" fill="#d62f1f"/>
+<text x="770" y="464" text-anchor="middle" class="s" font-size="10.5">VDD</text>
+<path d="M810 450V270" stroke="#c98f00" stroke-width="2.6" fill="none" />
+<circle cx="810" cy="270" r="5" fill="#c98f00"/>
+<text x="810" y="464" text-anchor="middle" class="s" font-size="10.5">DQ</text>
+<path d="M850 450V390" stroke="#1d1d1f" stroke-width="2.6" fill="none" />
+<circle cx="850" cy="390" r="5" fill="#1d1d1f"/>
+<text x="850" y="464" text-anchor="middle" class="s" font-size="10.5">GND</text>
+<path d="M770 279V261" stroke="#fff" stroke-width="7"/>
+<path d="M770 279A9 9 0 0 1 770 261" stroke="#d62f1f" stroke-width="2.6" fill="none" />
+<path d="M770 399V381" stroke="#fff" stroke-width="7"/>
+<path d="M770 399A9 9 0 0 1 770 381" stroke="#d62f1f" stroke-width="2.6" fill="none" />
+<path d="M810 399V381" stroke="#fff" stroke-width="7"/>
+<path d="M810 399A9 9 0 0 1 810 381" stroke="#c98f00" stroke-width="2.6" fill="none" />
+<text x="40" y="600" class="t b">Notes</text>
+<text x="40" y="623" class="s">• Both sensors share the same three wires (in parallel), normal power (not parasite power).</text>
+<text x="40" y="643" class="s">• Waterproof probes: red = VDD, yellow (or white) = DQ, black = GND.</text>
+<text x="40" y="663" class="s">• The firmware finds both sensors by their 1-Wire address and reads them at 12-bit resolution.</text>
+<text x="40" y="683" class="s">• Which probe is Sensor 0 and which is Sensor 1: "Swap sensors" in Setup.</text>
+<text x="40" y="703" class="s">• Long cables (more than about 5 m): use 2.2 kΩ for R1.</text>
+</svg>
